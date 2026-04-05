@@ -1,2 +1,1 @@
-# wellness app
-
+# Wellness-App
